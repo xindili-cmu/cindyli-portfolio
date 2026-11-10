@@ -2798,6 +2798,15 @@ document.addEventListener('DOMContentLoaded', function(){
       href: 'https://github.com/xindili-cmu/pittsburgh-paving-optimization'
     }
   }, {
+    tag: 'LLM Fine-Tuning / Healthcare',
+    cat: 'ai',
+    name: 'Does Fine-Tuning Fix What Prompting Could Not?',
+    desc: 'Three LoRA adapters for a hospital drug-information assistant that runs a small local model, Phi-4-mini-instruct (3.8B), on public FDA records. Each adapter targets one failure that prompts and decoding settings did not move, and is compared with the base model on held-out data. Valid six-field records rose from 0 of 50 to 50 of 50, and answers that are correct and cite a supplied record rose from 12% to 74% on a question type never seen in training. The fine-tuned safety filter matched the original at lower cost, and two earlier baselines changed when rerun on another machine. Team of four (CMU 95-820); I built the request classifier: the human-reviewed training set, a held-out attack set, and its evaluation.',
+    tech: ['Phi-4-mini', 'LoRA', 'RAG', 'openFDA', 'Python'],
+    thumb: 'lora-cover.jpg',
+    rawThumb: true,
+    gallery: ['lora-cover.jpg', 'lora-poster.jpg']
+  }, {
     tag: 'AI / NLP',
     cat: 'ai',
     name: 'Climate Finance Research Agent',
