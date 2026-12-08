@@ -1580,9 +1580,18 @@ body.is-loading{overflow:hidden}
 
 <script>
 document.addEventListener('DOMContentLoaded', function(){
-/* timeline-data.js — all 15 experience entries, distilled from source. */
+/* timeline-data.js — all 16 experience entries, distilled from source. */
 
 window.TimelineData = [{
+  period: '2026',
+  healthcare: false,
+  logo: 'C',
+  logoImg: 'edu_cmu.png',
+  role: 'Teaching Assistant',
+  company: 'Carnegie Mellon University, Heinz College, Pittsburgh, PA',
+  url: 'https://www.heinz.cmu.edu/',
+  bullets: ['90-800 Exploratory Data Analysis and Visualization with Python (Prof. Michael Simko): graded weekly Python labs and homework and held office hours for a section of about 30 students.', '95-762 Decision Modeling (Prof. Jonathan Caulkins): held weekly office hours and drafted the grading rubric for the course\'s video assignment.']
+}, {
   period: '2026',
   current: true,
   healthcare: true,
@@ -1735,7 +1744,7 @@ const {
   useState,
   useCallback
 } = React;
-const SPLIT_AT = 7; // first N items render as vertical, rest hang horizontal
+const SPLIT_AT = 8; // first N items render as vertical, rest hang horizontal
 
 /* ─────────────────────────────────────────────────────────
    Lightbox helper — overlays the full-resolution image
